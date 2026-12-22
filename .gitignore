@@ -1,0 +1,9 @@
+/output/
+/data/*.pkl
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+*.log
